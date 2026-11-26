@@ -6,7 +6,7 @@
 
 A make.fun entry for ["Rejected Olympic Sports"](https://make.fun/bounty/u-motasimfuad-rejected-olympic-sports-9d83e7da) ($2 USDC prize pool).
 
-The program writes one funny single-line rejected Olympic sport — flamekeeping, where athletes guard a single candle outdoors and the wind is the unbeaten opponent.
+The program writes one funny single-line rejected Olympic sport — "Flamekeeping: one candle, four hours, open air — wind undefeated since 1896."
 
 ## Run it
 
